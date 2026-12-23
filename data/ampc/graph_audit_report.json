@@ -1,0 +1,99 @@
+{
+  "T_0.40": {
+    "thresh": 0.4,
+    "n_comps": 1821,
+    "top10_sizes": [
+      262714,
+      67,
+      40,
+      28,
+      25,
+      24,
+      20,
+      17,
+      17,
+      14
+    ],
+    "n_large_gt80_comps": 1,
+    "n_large_mols": 262714,
+    "n_small_le80_mols": 2829,
+    "small_frac": 0.0107,
+    "duals_in_large": 39,
+    "duals_in_small": 4,
+    "aggs_in_large": 1202,
+    "aggs_in_small": 12,
+    "small_dual_cids": [
+      864,
+      2259,
+      54117,
+      2316382
+    ]
+  },
+  "T_0.45": {
+    "thresh": 0.45,
+    "n_comps": 4185,
+    "top10_sizes": [
+      257838,
+      166,
+      90,
+      69,
+      67,
+      49,
+      47,
+      46,
+      40,
+      38
+    ],
+    "n_large_gt80_comps": 3,
+    "n_large_mols": 258094,
+    "n_small_le80_mols": 7449,
+    "small_frac": 0.0281,
+    "duals_in_large": 38,
+    "duals_in_small": 5,
+    "aggs_in_large": 1176,
+    "aggs_in_small": 38,
+    "small_dual_cids": [
+      864,
+      2259,
+      53025,
+      54117,
+      2316382
+    ]
+  },
+  "T_0.50": {
+    "thresh": 0.5,
+    "n_comps": 9936,
+    "top10_sizes": [
+      244513,
+      342,
+      327,
+      214,
+      209,
+      179,
+      168,
+      165,
+      107,
+      90
+    ],
+    "n_large_gt80_comps": 10,
+    "n_large_mols": 246314,
+    "n_small_le80_mols": 19229,
+    "small_frac": 0.0724,
+    "duals_in_large": 33,
+    "duals_in_small": 10,
+    "aggs_in_large": 1116,
+    "aggs_in_small": 98,
+    "small_dual_cids": [
+      864,
+      2259,
+      3259,
+      53025,
+      54117,
+      107794,
+      2316382,
+      3453217,
+      5309478,
+      6375161
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "split": "balanced_ood",
+  "method": "Layer Expected Gradients (Erion et al., Nature Machine Intelligence 2021) at pre-pooling atom embeddings",
+  "n_baselines": 128,
+  "n_baselines_pos": 7,
+  "n_baselines_neg": 121,
+  "n_steps": 32,
+  "seed": 42,
+  "n_test_mols": 4961,
+  "n_test_atoms_total": 111946,
+  "n_test_atoms_organic": 111943,
+  "completeness_median": 0.003965506315580569,
+  "completeness_mean": 0.005648336814741557,
+  "completeness_p99": 0.03381444499827919,
+  "completeness_max": 0.1662454903125763,
+  "global_metrics": {
+    "mol_prob_spearman_clogp": {
+      "base_mean": 0.37077841128170785,
+      "base_sd": 0.014210903194325436,
+      "random_mean": 0.29977981649427915,
+      "random_sd": 0.04402585694784492,
+      "primol_mean": -0.34348562865964183,
+      "primol_sd": 0.04915377566042002,
+      "p_vs_base": 2.9576031558233914e-23,
+      "p_vs_random": 7.095582623894758e-22
+    },
+    "atom_spearman_tpsa_all": {
+      "base_mean": -0.057013535243962965,
+      "base_sd": 0.06624533927021511,
+      "random_mean": -0.08988014506659478,
+      "random_sd": 0.10265615580318162,
+      "primol_mean": 0.544156110249101,
+      "primol_sd": 0.03599191497495137,
+      "p_vs_base": 1.3025281931070248e-18,
+      "p_vs_random": 1.4249587300475853e-17
+    },
+    "atom_spearman_crippen_all": {
+      "base_mean": 0.22331510677315594,
+      "base_sd": 0.04567532565562902,
+      "random_mean": 0.14480110007271013,
+      "random_sd": 0.06514797128971297,
+      "primol_mean": -0.21615906622968994,
+      "primol_sd": 0.05507999193765759,
+      "p_vs_base": 6.115745437054626e-17,
+      "p_vs_random": 1.7888914594561646e-14
+    },
+    "within_mol_spearman_crippen_aid485341": {
+      "base_mean": 0.14666315775307687,
+      "base_sd": 0.05469425462588916,
+      "random_mean": 0.05712422820120111,
+      "random_sd": 0.07717804034942032,
+      "primol_mean": -0.26111079974663515,
+      "primol_sd": 0.06097306670872918,
+      "p_vs_base": 8.768476699443873e-15,
+      "p_vs_random": 2.334288815695935e-12
+    },
+    "polar_minus_lipophilic_atom_eg": {
+      "base_mean": -0.4106711881493621,
+      "base_sd": 0.1544218190671916,
+      "random_mean": -0.0807929638288694,
+      "random_sd": 0.21261467360609765,
+      "primol_mean": 1.2739021247031375,
+      "primol_sd": 0.12233858607560288,
+      "p_vs_base": 1.6691723402910172e-18,
+      "p_vs_random": 5.902279792330169e-17
+    }
+  }
+}

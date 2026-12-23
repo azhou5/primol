@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "primol"
+version = "0.1.0"
+description = "Prior-guided molecular representation learning via substructure contrastive supervision"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Andrew Z. Zhou", email = "azhou@hms.harvard.edu" },
+    { name = "Lia R. Serrano" },
+    { name = "Yasha Ektefaie" },
+    { name = "Maha R. Farhat" },
+]
+dependencies = [
+    "chemprop>=2.0,<3.0",
+    "lightning>=2.2",
+    "matplotlib>=3.8",
+    "numpy>=1.26,<2.0",
+    "pandas>=2.1",
+    "rdkit>=2023.9",
+    "scikit-learn>=1.4",
+    "scipy>=1.12",
+    "torch>=2.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+primol = "primol.cli:main"
+
+[project.urls]
+Repository = "https://github.com/azhou5/primol"
+
+[tool.setuptools.packages.find]
+where = ["src"]

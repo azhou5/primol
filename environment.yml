@@ -1,0 +1,18 @@
+name: primol
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10.14
+  - pip
+  - rdkit=2023.09.6
+  - numpy=1.26.4
+  - pandas=2.1.4
+  - scipy=1.14.1
+  - scikit-learn=1.7.1
+  - matplotlib=3.9.2
+  - pip:
+      - torch==2.3.0
+      - lightning==2.5.1.post0
+      - chemprop==2.1.0
+      - pytest>=8.0

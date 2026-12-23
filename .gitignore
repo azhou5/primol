@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Model weights and training runs
+*.pt
+*.pth
+*.ckpt
+runs/
+outputs/
+lightning_logs/
+figures/output/
+
+# User-supplied restricted ReFRAME files (reframedb.org/terms)
+data/reframe/*raw*.csv
+data/reframe/reframe_a00095_to_a00191*.csv
+data/reframe/*.tsv
+data/reframe/*.xlsx
+
+# Local environment / editor artifacts
+.env
+.DS_Store
+*.log
+*.tmp

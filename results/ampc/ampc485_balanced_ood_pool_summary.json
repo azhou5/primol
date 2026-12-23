@@ -1,0 +1,17 @@
+{
+  "split": "balanced_ood",
+  "rule_backend": "tpsa_low",
+  "tpsa_per_ha_threshold": 2.0,
+  "rule_mode": "suppress",
+  "train_unique_smiles": 9030,
+  "train_fragmented_ge2": 8978,
+  "suppress_low_tpsa_per_ha_entered": 8978,
+  "suppress_low_tpsa_per_ha_paired": 8764,
+  "suppress_low_tpsa_per_ha_pair_pct": 97.62,
+  "y1_entered": 464,
+  "y1_paired": 459,
+  "y0_entered": 8514,
+  "y0_paired": 8305,
+  "union_reused_from_donors": 1760,
+  "union_timeouts": 1
+}
